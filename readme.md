@@ -20,7 +20,7 @@ It reduces a 2D dataset to 1D and visualizes the result using **matplotlib-cpp**
 
 ## Setup & Run
 
-1. Clone repository and include `matplotlib-cpp` folder.  
+1. Clone repository and include `matplotlib-cpp` folder. Use ``` git clone https://github.com/lava/matplotlib-cpp ``` commnad.
 2. Install dependencies: `Eigen3`, `Python3`, `NumPy`.  
 3. Build:
 
